@@ -277,6 +277,7 @@ code {
 
 .site-icon-button {
   min-width: 44px;
+  min-height: 44px;
   padding: 8px 10px;
   font-size: 1rem;
 }
@@ -501,7 +502,7 @@ code {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 34px;
+  min-height: 44px;
   padding: 6px 8px;
   border: 1px solid var(--site-line);
   border-radius: var(--site-radius);
@@ -547,7 +548,7 @@ code {
 
 .hud-grid button,
 .dpad button {
-  min-height: 38px;
+  min-height: 44px;
   padding: 6px 8px;
   border: 1px solid var(--site-line);
   border-radius: var(--site-radius);
@@ -586,7 +587,7 @@ code {
 .hud-field select {
   flex: 1 1 auto;
   min-width: 0;
-  min-height: 38px;
+  min-height: 44px;
   padding: 6px 8px;
   border: 1px solid var(--site-line);
   border-radius: var(--site-radius);
@@ -676,6 +677,16 @@ code {
 
 .section-head .site-eyebrow {
   margin-bottom: 20px;
+}
+
+/* L'eyebrow arriva dalla shell condivisa (site-privacy/site.css) in --site-muted:
+   4.42:1 sul fondo soft, sotto la soglia AA. In tema chiaro scende di tono. */
+body .site-eyebrow {
+  color: hsl(215 28% 30%);
+}
+
+html.dark body .site-eyebrow {
+  color: var(--site-muted);
 }
 
 .timeline {
