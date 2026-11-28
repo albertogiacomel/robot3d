@@ -4,19 +4,19 @@
   "site": "robot3d.giacomel.info",
   "source": {
     "repository": "albertogiacomel/videogames-kit",
-    "commit": "f1dee55f0af91aecc9d7513f50817c2c0002574a",
-    "dirty": true
+    "commit": "9ad795418b8bca2643bbcfb08259cbe4d6f27543",
+    "dirty": false
   },
   "files": [
     {
       "path": "runtime.js",
-      "bytes": 24534,
-      "sha256": "74ec7fb53ad3461977aa43b0daaca06da099ead55a5fdacbcde9a28663870b90"
+      "bytes": 25247,
+      "sha256": "6c0a846b62c12cbb31ae7db89906879540c98a43057d31cea51c232898913586"
     },
     {
       "path": "site.css",
-      "bytes": 11155,
-      "sha256": "017d648f646b893a0d127c69a042874d58e4b62a3c79bbf17d8f2333066183ad"
+      "bytes": 11906,
+      "sha256": "9693e4254094773606d0a7d138f3bc285700d15c74d270feffc41a86deb14a7f"
     },
     {
       "path": "favicon.svg",
@@ -25,8 +25,8 @@
     },
     {
       "path": "design-tokens.css",
-      "bytes": 3003,
-      "sha256": "130f11411e4f42059b16f74f95cf7e5ce295af4956133b78c0fab799d1dae2d1"
+      "bytes": 3960,
+      "sha256": "73b4f8c364f8b2833f9f4a582faf40e66bae3de7f1291dd190b0c6c6b05ed271"
     },
     {
       "path": "fonts/inter-latin.woff2",
